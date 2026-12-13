@@ -1,7 +1,7 @@
 
 # GrimWorld 40,000 - Framework [Unofficial Continuation]
 
-![GrimWorld Framework - Unofficial Continuation](About/Preview.png)
+![GrimWorld Framework - Unofficial Continuation](![alt](about/preview.png))
 
 ![RimWorld](https://img.shields.io/badge/RimWorld-1.7-orange)
 ![.NET](https://img.shields.io/badge/.NET-10.0-512BD4)
